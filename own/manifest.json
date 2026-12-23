@@ -187,6 +187,10 @@
   "stone": {
    "file": "own:stone",
    "scale": 1
+  },
+  "gold": {
+   "file": "own:gold",
+   "scale": 1
   }
  },
  "terrain": {
