@@ -121,7 +121,52 @@
    }
   }
  },
- "units": {},
+ "units": {
+  "england": {
+   "citizen": {
+    "file": "own:citizen_england",
+    "scale": 0.36,
+    "speed": 0.6
+   },
+   "archer": {
+    "file": "own:archer_england",
+    "scale": 0.36,
+    "speed": 0.6
+   },
+   "infantry": {
+    "file": "own:infantry_england",
+    "scale": 0.36,
+    "speed": 0.55
+   },
+   "cavalry": {
+    "file": "own:cavalry_england",
+    "scale": 0.36,
+    "speed": 0.9
+   }
+  },
+  "france": {
+   "citizen": {
+    "file": "own:citizen_france",
+    "scale": 0.36,
+    "speed": 0.6
+   },
+   "archer": {
+    "file": "own:archer_france",
+    "scale": 0.36,
+    "speed": 0.6
+   },
+   "infantry": {
+    "file": "own:infantry_france",
+    "scale": 0.36,
+    "speed": 0.55
+   },
+   "cavalry": {
+    "file": "own:cavalry_france",
+    "scale": 0.36,
+    "speed": 0.9
+   }
+  }
+ },
  "scenery": {
   "tree_round": {
    "file": "own:tree_round",
