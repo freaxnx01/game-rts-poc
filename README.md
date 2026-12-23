@@ -18,6 +18,7 @@ food, wood, gold and stone and put up buildings, which train new units. Units wa
   T stands ground, J is aggressive again
 - Fog of war: clouds hide what nobody has seen; I (or the button) lets a unit explore on its own
 - Walls: select citizens, choose the wall and drag it across the map; gates and towers also fit into a wall later; Delete tears them down
+- Repair: select citizens and right-click a damaged building
 - F1 or the button "Tasten" shows all keys
 - Esc pauses and opens the menu: save, load, new game (saved games stay in your browser)
 - To build, select citizens and click a building in the bottom bar; green means it fits, R turns it,
