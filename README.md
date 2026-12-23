@@ -14,6 +14,8 @@ food, wood, gold and stone and put up buildings, which train new units. Units wa
   buildings, arquebusiers, cavaliers and cannons; the computer gets there too
 - To gather, select citizens and right-click a tree, gold, stone, berries, a deer or a field
 - To attack, select soldiers and right-click an enemy or one of his buildings
+- Shift + right-click sets way points; A and a click, or Ctrl + right-click, attacks everyone on the way;
+  T stands ground, J is aggressive again
 - To build, select citizens and click a building in the bottom bar; green means it fits, R turns it,
   Shift places several, right-click or Esc cancels
 - To train, click a town centre, barracks or stable; right-click the map to set the rally point
