@@ -16,6 +16,8 @@ food, wood, gold and stone and put up buildings, which train new units. Units wa
 - To attack, select soldiers and right-click an enemy or one of his buildings
 - Shift + right-click sets way points; A and a click, or Ctrl + right-click, attacks everyone on the way;
   T stands ground, J is aggressive again
+- Fog of war: clouds hide what nobody has seen; I (or the button) lets a unit explore on its own
+- Esc pauses and opens the menu: save, load, new game (saved games stay in your browser)
 - To build, select citizens and click a building in the bottom bar; green means it fits, R turns it,
   Shift places several, right-click or Esc cancels
 - To train, click a town centre, barracks or stable; right-click the map to set the rally point
