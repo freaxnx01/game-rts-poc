@@ -2,9 +2,9 @@
 
 Graphics proof of concept for a browser strategy game: isometric camera, two medieval
 villages, animated units, box selection and right-click movement. Playable so far: citizens gather
-wood, gold and stone and put up buildings, which train new units. No combat yet.
+wood, gold and stone and put up buildings, which train new units. Units walk around obstacles. No combat yet.
 
-**Play:** https://freaxnx01.github.io/game-rts-poc/
+**Play:** https://rts-poc.freax.games/
 
 - Drag or click to select, right-click to walk
 - To gather, select citizens and right-click a tree, gold or stone
@@ -14,7 +14,7 @@ wood, gold and stone and put up buildings, which train new units. No combat yet.
 - WASD, arrow keys or the screen edge to scroll, mouse wheel to zoom, Q / E to rotate
 - L switches between our own look and a cartoon look
 - 1 to attack, 2 to die (animation test)
-- [`?units=300`](https://freaxnx01.github.io/game-rts-poc/?units=300) for the performance test
+- [`?units=300`](https://rts-poc.freax.games/?units=300) for the performance test
 
 This repo holds the built page only.
 
