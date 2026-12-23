@@ -17,6 +17,18 @@ wood, gold and stone and put up buildings, which train new units. Units walk aro
 - Delete dismisses the selected units
 - [`?units=300`](https://rts-poc.freax.games/?units=300) for the performance test
 
+- Buttons at the top left switch music and sound effects on and off
+
+## Sound credits
+
+Music made with Suno (freaxnx01). Effects from CC0 recordings on OpenGameArt:
+[sword clashes](https://opengameart.org/content/20-sword-sound-effects-attacks-and-clashes),
+[swishes](https://opengameart.org/content/swishes-sound-pack),
+[metal and wood](https://opengameart.org/content/100-cc0-metal-and-wood-sfx),
+[RPG SFX](https://opengameart.org/content/80-cc0-rpg-sfx),
+[tree](https://opengameart.org/content/tree-chop-fall-thud),
+[rock](https://opengameart.org/content/breaking-rock).
+
 This repo holds the built page only.
 
 ## Credits
