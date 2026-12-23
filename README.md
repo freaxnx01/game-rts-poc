@@ -7,6 +7,8 @@ food, wood, gold and stone and put up buildings, which train new units. Units wa
 **Play:** https://rts-poc.freax.games/
 
 - Drag or click to select, double-click for all of a kind, right-click to walk
+- Ctrl + number saves a group, the number selects it, twice jumps there
+- H town centre, Tab / F2 idle citizens, comma / F3 idle soldiers, plus / minus game speed
 - To gather, select citizens and right-click a tree, gold, stone, berries, a deer or a field
 - To attack, select soldiers and right-click an enemy or one of his buildings
 - To build, select citizens and click a building in the bottom bar; green means it fits, R turns it,
