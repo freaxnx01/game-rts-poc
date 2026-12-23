@@ -18,6 +18,7 @@ food, wood, gold and stone and put up buildings, which train new units. Units wa
   Shift places several, right-click or Esc cancels
 - To train, click a town centre, barracks or stable; right-click the map to set the rally point
 - WASD, arrow keys or the screen edge to scroll, mouse wheel to zoom, Q / E to rotate
+- Minimap at the bottom right: click or drag to look there, right-click to send units; attacks on you blink
 - L switches between our own look and a cartoon look
 - Delete dismisses the selected units
 - [`?units=300`](https://rts-poc.freax.games/?units=300) for the performance test
