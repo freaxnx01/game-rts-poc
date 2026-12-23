@@ -1,0 +1,151 @@
+{
+ "buildings": {
+  "england": {
+   "town_center": {
+    "files": [
+     "own:hall_thatch"
+    ],
+    "scale": 1
+   },
+   "house": {
+    "files": [
+     "own:cottage",
+     "own:longhouse",
+     "own:cottage_wide"
+    ],
+    "scale": 1
+   },
+   "settlement": {
+    "files": [
+     "own:barn"
+    ],
+    "scale": 1
+   },
+   "tower": {
+    "files": [
+     "own:tower_shingle"
+    ],
+    "scale": 1
+   },
+   "well": {
+    "files": [
+     "own:well"
+    ],
+    "scale": 1
+   },
+   "haystack": {
+    "files": [
+     "own:haystack"
+    ],
+    "scale": 1
+   },
+   "woodpile": {
+    "files": [
+     "own:woodpile"
+    ],
+    "scale": 1
+   },
+   "fence": {
+    "files": [
+     "own:fence"
+    ],
+    "scale": 1
+   },
+   "wall": {
+    "files": [
+     "own:wall_straight",
+     "own:wall_connector",
+     "own:wall_gate"
+    ],
+    "scale": 1
+   }
+  },
+  "france": {
+   "town_center": {
+    "files": [
+     "own:hall_slate"
+    ],
+    "scale": 1
+   },
+   "house": {
+    "files": [
+     "own:townhouse",
+     "own:townhouse_wide",
+     "own:cottage_slate"
+    ],
+    "scale": 1
+   },
+   "settlement": {
+    "files": [
+     "own:barn"
+    ],
+    "scale": 1
+   },
+   "tower": {
+    "files": [
+     "own:tower_slate"
+    ],
+    "scale": 1
+   },
+   "well": {
+    "files": [
+     "own:well"
+    ],
+    "scale": 1
+   },
+   "haystack": {
+    "files": [
+     "own:haystack"
+    ],
+    "scale": 1
+   },
+   "woodpile": {
+    "files": [
+     "own:woodpile"
+    ],
+    "scale": 1
+   },
+   "fence": {
+    "files": [
+     "own:fence"
+    ],
+    "scale": 1
+   },
+   "wall": {
+    "files": [
+     "own:wall_straight",
+     "own:wall_connector",
+     "own:wall_gate"
+    ],
+    "scale": 1
+   }
+  }
+ },
+ "units": {},
+ "scenery": {
+  "tree_round": {
+   "file": "own:tree_round",
+   "scale": 1
+  },
+  "tree_tall": {
+   "file": "own:tree_tall",
+   "scale": 1
+  },
+  "tree_wide": {
+   "file": "own:tree_wide",
+   "scale": 1
+  },
+  "bush": {
+   "file": "own:bush",
+   "scale": 1
+  },
+  "stone": {
+   "file": "own:stone",
+   "scale": 1
+  }
+ },
+ "terrain": {
+  "grass": "grass.jpg",
+  "dry": "dirt.jpg"
+ }
+}
