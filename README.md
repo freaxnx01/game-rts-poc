@@ -10,6 +10,8 @@ food, wood, gold and stone and put up buildings, which train new units. Units wa
 - Ctrl + number saves a group, the number selects it, twice jumps there
 - H town centre, Tab / F2 idle citizens, comma / F3 idle soldiers, plus / minus game speed
 - The button at the top left sets the opponent to normal, easy or off (then you command both sides)
+- The town centre researches the age of gunpowder (600 food, 600 gold, needs a barracks): new
+  buildings, arquebusiers, cavaliers and cannons; the computer gets there too
 - To gather, select citizens and right-click a tree, gold, stone, berries, a deer or a field
 - To attack, select soldiers and right-click an enemy or one of his buildings
 - To build, select citizens and click a building in the bottom bar; green means it fits, R turns it,
@@ -30,7 +32,9 @@ Music made with Suno (freaxnx01). Effects from CC0 recordings on OpenGameArt:
 [metal and wood](https://opengameart.org/content/100-cc0-metal-and-wood-sfx),
 [RPG SFX](https://opengameart.org/content/80-cc0-rpg-sfx),
 [tree](https://opengameart.org/content/tree-chop-fall-thud),
-[rock](https://opengameart.org/content/breaking-rock).
+[rock](https://opengameart.org/content/breaking-rock),
+[gunshots](https://opengameart.org/content/gunshots),
+[cannon](https://opengameart.org/content/cannon-fire) and [its impact](https://opengameart.org/content/cannon-hit-wall).
 
 This repo holds the built page only.
 

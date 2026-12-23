@@ -1,11 +1,20 @@
 {
  "buildings": {
   "england": {
+   "siege_workshop": {
+    "files": [
+     "own:workshop_brick"
+    ],
+    "scale": 1
+   },
    "town_center": {
     "files": [
      "own:hall_thatch"
     ],
-    "scale": 1
+    "scale": 1,
+    "later": [
+     "own:hall_brick"
+    ]
    },
    "house": {
     "files": [
@@ -13,13 +22,20 @@
      "own:longhouse",
      "own:cottage_wide"
     ],
-    "scale": 1
+    "scale": 1,
+    "later": [
+     "own:house_brick",
+     "own:house_wide_brick"
+    ]
    },
    "settlement": {
     "files": [
      "own:barn"
     ],
-    "scale": 1
+    "scale": 1,
+    "later": [
+     "own:barn_brick"
+    ]
    },
    "tower": {
     "files": [
@@ -31,13 +47,19 @@
     "files": [
      "own:barracks_shingle"
     ],
-    "scale": 1
+    "scale": 1,
+    "later": [
+     "own:barracks_brick"
+    ]
    },
    "stable": {
     "files": [
      "own:stable_thatch"
     ],
-    "scale": 1
+    "scale": 1,
+    "later": [
+     "own:stable_brick"
+    ]
    },
    "well": {
     "files": [
@@ -73,11 +95,20 @@
    }
   },
   "france": {
+   "siege_workshop": {
+    "files": [
+     "own:workshop_ashlar"
+    ],
+    "scale": 1
+   },
    "town_center": {
     "files": [
      "own:hall_slate"
     ],
-    "scale": 1
+    "scale": 1,
+    "later": [
+     "own:hall_ashlar"
+    ]
    },
    "house": {
     "files": [
@@ -85,13 +116,20 @@
      "own:townhouse_wide",
      "own:cottage_slate"
     ],
-    "scale": 1
+    "scale": 1,
+    "later": [
+     "own:house_ashlar",
+     "own:house_wide_ashlar"
+    ]
    },
    "settlement": {
     "files": [
      "own:barn"
     ],
-    "scale": 1
+    "scale": 1,
+    "later": [
+     "own:barn_ashlar"
+    ]
    },
    "tower": {
     "files": [
@@ -103,13 +141,19 @@
     "files": [
      "own:barracks_slate"
     ],
-    "scale": 1
+    "scale": 1,
+    "later": [
+     "own:barracks_ashlar"
+    ]
    },
    "stable": {
     "files": [
      "own:stable_slate"
     ],
-    "scale": 1
+    "scale": 1,
+    "later": [
+     "own:stable_ashlar"
+    ]
    },
    "well": {
     "files": [
@@ -166,6 +210,21 @@
     "file": "own:cavalry_england",
     "scale": 0.36,
     "speed": 0.9
+   },
+   "gunner": {
+    "file": "own:gunner_england",
+    "scale": 0.36,
+    "speed": 0.55
+   },
+   "cavalier": {
+    "file": "own:cavalier_england",
+    "scale": 0.36,
+    "speed": 0.9
+   },
+   "cannon": {
+    "file": "own:cannon_england",
+    "scale": 0.36,
+    "speed": 0.5
    }
   },
   "france": {
@@ -188,6 +247,21 @@
     "file": "own:cavalry_france",
     "scale": 0.36,
     "speed": 0.9
+   },
+   "gunner": {
+    "file": "own:gunner_france",
+    "scale": 0.36,
+    "speed": 0.55
+   },
+   "cavalier": {
+    "file": "own:cavalier_france",
+    "scale": 0.36,
+    "speed": 0.9
+   },
+   "cannon": {
+    "file": "own:cannon_france",
+    "scale": 0.36,
+    "speed": 0.5
    }
   }
  },
