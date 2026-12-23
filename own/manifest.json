@@ -27,6 +27,18 @@
     ],
     "scale": 1
    },
+   "barracks": {
+    "files": [
+     "own:barracks_shingle"
+    ],
+    "scale": 1
+   },
+   "stable": {
+    "files": [
+     "own:stable_thatch"
+    ],
+    "scale": 1
+   },
    "well": {
     "files": [
      "own:well"
@@ -84,6 +96,18 @@
    "tower": {
     "files": [
      "own:tower_slate"
+    ],
+    "scale": 1
+   },
+   "barracks": {
+    "files": [
+     "own:barracks_slate"
+    ],
+    "scale": 1
+   },
+   "stable": {
+    "files": [
+     "own:stable_slate"
     ],
     "scale": 1
    },
