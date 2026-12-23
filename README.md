@@ -1,11 +1,14 @@
 # game-rts-poc
 
 Graphics proof of concept for a browser strategy game: isometric camera, two medieval
-villages, animated units, box selection and right-click movement. Not a game yet.
+villages, animated units, box selection and right-click movement. First playable step: citizens put up
+buildings. No gathering, training or combat yet.
 
 **Play:** https://freaxnx01.github.io/game-rts-poc/
 
 - Drag or click to select, right-click to walk
+- To build, select citizens and click a building in the bottom bar; green means it fits, R turns it,
+  Shift places several, right-click or Esc cancels
 - WASD, arrow keys or the screen edge to scroll, mouse wheel to zoom, Q / E to rotate
 - L switches between our own look and a cartoon look
 - 1 to attack, 2 to die (animation test)
