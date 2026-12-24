@@ -36,6 +36,7 @@ food, wood, gold and stone and put up buildings, which train new units. Units wa
 - Cows, sheep, hens, a dog and a cat live in every village; in the creative mode you can add more
 - Favourites: drag buildings into the small bar (or right click them); one click, or B and the number, and the nearest citizens build
 - Archers also stand on gates, and the computer player guards its own
+- Gunpowder: kegs and petards, light the fuse and run; kegs set each other off, and rubble flies, bounces and rolls
 - F1 or the button "Tasten" shows all keys
 - Esc pauses and opens the menu: save, load, new game (saved games stay in your browser)
 - To build, select citizens and click a building in the bottom bar; green means it fits, R turns it,
