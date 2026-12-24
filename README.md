@@ -50,6 +50,7 @@ food, wood, gold and stone and put up buildings, which train new units. Units wa
 - Trade with other sides in peace, and allies who come to help
 - A map with a river, a wooden bridge and two fords
 - Carracks with guns and fire ships in the age of gunpowder; docks mend ships
+- A bell (G) sends the citizens to shelter and back to work
 - Suggested battles from history (menu, "Neue Partie"), or choose everything yourself
 - F1 shows all keys, F4 the frame rate; sound and opponent are in the menu
 - Esc pauses and opens the menu: save, load, new game (saved games stay in your browser)
