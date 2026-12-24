@@ -33,6 +33,7 @@ food, wood, gold and stone and put up buildings, which train new units. Units wa
 - A Christmas tree in every village from the first of December to the sixth of January (`?xmas=on` at any time)
 - Archers and gunners climb your walls: select them and right click the wall
 - Creative mode (menu, or `?mode=creative`): one village, no enemy, everything for free; paint woods, put up fences, flowers and snowmen
+- Cows, sheep, hens, a dog and a cat live in every village; in the creative mode you can add more
 - F1 or the button "Tasten" shows all keys
 - Esc pauses and opens the menu: save, load, new game (saved games stay in your browser)
 - To build, select citizens and click a building in the bottom bar; green means it fits, R turns it,
