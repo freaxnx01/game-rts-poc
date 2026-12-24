@@ -31,6 +31,7 @@ food, wood, gold and stone and put up buildings, which train new units. Units wa
 - Soldiers on foot can man a tower: select them and right click it; archers shoot from inside
 - Mountains block sight and arrows; catapults throw over them
 - A Christmas tree in every village from the first of December to the sixth of January (`?xmas=on` at any time)
+- Archers and gunners climb your walls: select them and right click the wall
 - F1 or the button "Tasten" shows all keys
 - Esc pauses and opens the menu: save, load, new game (saved games stay in your browser)
 - To build, select citizens and click a building in the bottom bar; green means it fits, R turns it,
