@@ -23,6 +23,7 @@ food, wood, gold and stone and put up buildings, which train new units. Units wa
 - The workshop builds rams, catapults and more; right click a wall with a siege tower and your soldiers can cross it
 - Fire: draw a fire trench and light it with archers (right click); build a burning ball on a hill, select it and right click to roll it down
 - Practice ground: menu (Escape) or `?mode=practice`, every unit and building of both sides for nothing
+- Winter landscape: menu (Esc), new game, or `?season=winter`
 - F1 or the button "Tasten" shows all keys
 - Esc pauses and opens the menu: save, load, new game (saved games stay in your browser)
 - To build, select citizens and click a building in the bottom bar; green means it fits, R turns it,
