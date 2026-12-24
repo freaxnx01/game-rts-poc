@@ -27,6 +27,7 @@ food, wood, gold and stone and put up buildings, which train new units. Units wa
 - Sides: England, France or the Swiss, for you and the opponent: menu (Esc), new game, or `?own=swiss&rival=france`
 - Heroes: train Henry V, Joan of Arc or Winkelried in the town centre; V selects the hero, X uses the special action
 - Lakes with fish: citizens build a dock on the shore, it trains fishing boats, a right click on a shoal sends them out
+- Two maps (menu, new game, or `?water=strait`): lakes, or a strait that only ships can cross. Transports carry troops, warships shell the shore
 - F1 or the button "Tasten" shows all keys
 - Esc pauses and opens the menu: save, load, new game (saved games stay in your browser)
 - To build, select citizens and click a building in the bottom bar; green means it fits, R turns it,
