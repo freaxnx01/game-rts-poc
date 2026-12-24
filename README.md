@@ -55,6 +55,7 @@ food, wood, gold and stone and put up buildings, which train new units. Units wa
 - Creative mode: undo, redo and goals with stars
 - Sheep behind the houses for food, and wild boars that fight back
 - In winter the river freezes: walk over the ice, or break it with stones and cannonballs
+- Blow up the bridge with powder kegs, and build it again
 - Suggested battles from history (menu, "Neue Partie"), or choose everything yourself
 - F1 shows all keys, F4 the frame rate; sound and opponent are in the menu
 - Esc pauses and opens the menu: save, load, new game (saved games stay in your browser)
