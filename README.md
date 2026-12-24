@@ -57,6 +57,7 @@ food, wood, gold and stone and put up buildings, which train new units. Units wa
 - In winter the river freezes: walk over the ice, or break it with stones and cannonballs
 - Blow up the bridge with powder kegs, and build it again
 - The Ottomans: archers on horses, janissaries, great bombards and the band of Süleyman
+- The Hussites: flails, early hand guns and war wagons that Jan Žižka chains into a fort
 - Suggested battles from history (menu, "Neue Partie"), or choose everything yourself
 - F1 shows all keys, F4 the frame rate; sound and opponent are in the menu
 - Esc pauses and opens the menu: save, load, new game (saved games stay in your browser)
