@@ -45,6 +45,7 @@ food, wood, gold and stone and put up buildings, which train new units. Units wa
 - Up to three computer opponents at once, everybody against everybody, on a bigger map
 - Diplomacy: click a picture at the top right to offer a truce or an alliance, or to send gifts
 - Scotland: Robert the Bruce and the schiltron, highlanders, light riders and tower houses
+- Blasts throw people through the air; the computer runs from burning fuses and blows up walls
 - Suggested battles from history (menu, "Neue Partie"), or choose everything yourself
 - F1 shows all keys, F4 the frame rate; sound and opponent are in the menu
 - Esc pauses and opens the menu: save, load, new game (saved games stay in your browser)
