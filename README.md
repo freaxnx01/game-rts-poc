@@ -48,6 +48,7 @@ food, wood, gold and stone and put up buildings, which train new units. Units wa
 - Blasts throw people through the air; the computer runs from burning fuses and blows up walls
 - Ireland: Brian Boru and his war horns, which put soldiers to flight, with javelins, ring farms and round towers
 - Trade with other sides in peace, and allies who come to help
+- A map with a river, a wooden bridge and two fords
 - Suggested battles from history (menu, "Neue Partie"), or choose everything yourself
 - F1 shows all keys, F4 the frame rate; sound and opponent are in the menu
 - Esc pauses and opens the menu: save, load, new game (saved games stay in your browser)
