@@ -24,6 +24,7 @@ food, wood, gold and stone and put up buildings, which train new units. Units wa
 - Fire: draw a fire trench and light it with archers (right click); build a burning ball on a hill, select it and right click to roll it down
 - Practice ground: menu (Escape) or `?mode=practice`, every unit and building of both sides for nothing
 - Winter landscape: menu (Esc), new game, or `?season=winter`
+- Heroes: train Henry V or Joan of Arc in the town centre; V selects the hero, X uses the special action
 - F1 or the button "Tasten" shows all keys
 - Esc pauses and opens the menu: save, load, new game (saved games stay in your browser)
 - To build, select citizens and click a building in the bottom bar; green means it fits, R turns it,
