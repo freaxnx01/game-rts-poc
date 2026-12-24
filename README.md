@@ -39,6 +39,7 @@ food, wood, gold and stone and put up buildings, which train new units. Units wa
 - Gunpowder: kegs and petards, light the fuse and run; kegs set each other off, and rubble flies, bounces and rolls
 - Viking age (menu, "Neue Partie"): Vikings against Anglo-Saxons, 793 to 1066, with longships, berserkers, housecarls, halls and palisades
 - Habsburg against the Swiss: Duke Leopold lets his knights dismount, as at Sempach in 1386
+- Round pictures of both leaders at the top right; a click shows what is known about their side
 - Suggested battles from history (menu, "Neue Partie"), or choose everything yourself
 - F1 shows all keys, F4 the frame rate; sound and opponent are in the menu
 - Esc pauses and opens the menu: save, load, new game (saved games stay in your browser)
