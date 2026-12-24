@@ -59,6 +59,7 @@ food, wood, gold and stone and put up buildings, which train new units. Units wa
 - The Ottomans: archers on horses, janissaries, great bombards and the band of Süleyman
 - The Hussites: flails, early hand guns and war wagons that Jan Žižka chains into a fort
 - Poland-Lithuania: knights, Lithuanian riders with bows and winged hussars that storm at a gallop
+- Signals in the sky (Alt + F) call allies to a place
 - Suggested battles from history (menu, "Neue Partie"), or choose everything yourself
 - F1 shows all keys, F4 the frame rate; sound and opponent are in the menu
 - Esc pauses and opens the menu: save, load, new game (saved games stay in your browser)
