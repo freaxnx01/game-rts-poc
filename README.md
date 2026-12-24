@@ -42,6 +42,7 @@ food, wood, gold and stone and put up buildings, which train new units. Units wa
 - Round pictures of both leaders at the top right; a click shows what is known about their side
 - The Picts against the vikings: round houses, carved stones, and King Eóganán, who lays his men in ambush
 - F shows the tree of progress: sharper blades, mail, better axes, masonry and more, researched in the buildings
+- Up to three computer opponents at once, everybody against everybody, on a bigger map
 - Suggested battles from history (menu, "Neue Partie"), or choose everything yourself
 - F1 shows all keys, F4 the frame rate; sound and opponent are in the menu
 - Esc pauses and opens the menu: save, load, new game (saved games stay in your browser)
