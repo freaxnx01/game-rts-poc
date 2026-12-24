@@ -28,6 +28,7 @@ food, wood, gold and stone and put up buildings, which train new units. Units wa
 - Heroes: train Henry V, Joan of Arc or Winkelried in the town centre; V selects the hero, X uses the special action
 - Lakes with fish: citizens build a dock on the shore, it trains fishing boats, a right click on a shoal sends them out
 - Three maps (menu, new game, or `?map=`): `lakes`, `strait`, which only ships can cross (transports carry troops, warships shell the shore), and `pass`, mountains with three passes that can be walled off
+- Soldiers on foot can man a tower: select them and right click it; archers shoot from inside
 - F1 or the button "Tasten" shows all keys
 - Esc pauses and opens the menu: save, load, new game (saved games stay in your browser)
 - To build, select citizens and click a building in the bottom bar; green means it fits, R turns it,
