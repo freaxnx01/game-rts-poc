@@ -84,7 +84,11 @@ Music made with Suno (freaxnx01). Effects from CC0 recordings on OpenGameArt:
 [tree](https://opengameart.org/content/tree-chop-fall-thud),
 [rock](https://opengameart.org/content/breaking-rock),
 [gunshots](https://opengameart.org/content/gunshots),
-[cannon](https://opengameart.org/content/cannon-fire) and [its impact](https://opengameart.org/content/cannon-hit-wall).
+[cannon](https://opengameart.org/content/cannon-fire) and [its impact](https://opengameart.org/content/cannon-hit-wall),
+[sheep](https://opengameart.org/content/sheep-baa),
+[thunder](https://opengameart.org/content/100-cc0-sfx-2),
+[birds](https://opengameart.org/content/ambient-bird-sounds),
+[crickets](https://opengameart.org/content/crickets-ambient-noise-loopable).
 
 This repo holds the built page only.
 
