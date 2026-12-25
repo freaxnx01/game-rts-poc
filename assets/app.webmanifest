@@ -1,0 +1,19 @@
+{
+  "name": "Mittelalter-RTS (Beta)",
+  "short_name": "Mittelalter",
+  "description": "Echtzeit-Strategie im Mittelalter: Dorf bauen, Truppen ausbilden, Burgen stürmen.",
+  "lang": "de",
+  "id": "../",
+  "start_url": "../",
+  "scope": "../",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "background_color": "#2c3a22",
+  "theme_color": "#1d1a14",
+  "categories": ["games"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
