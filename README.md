@@ -60,6 +60,8 @@ food, wood, gold and stone and put up buildings, which train new units. Units wa
 - The Hussites: flails, early hand guns and war wagons that Jan Žižka chains into a fort
 - Poland-Lithuania: knights, Lithuanian riders with bows and winged hussars that storm at a gallop
 - Signals in the sky (Alt + F) call allies to a place
+- Rules of your own: costs, health, damage, speed, supplies, names and colours
+- Scripts: write what happens in a game, try it out in fast forward, and play with it
 - Suggested battles from history (menu, "Neue Partie"), or choose everything yourself
 - F1 shows all keys, F4 the frame rate; sound and opponent are in the menu
 - Esc pauses and opens the menu: save, load, new game (saved games stay in your browser)
@@ -117,3 +119,4 @@ This repo holds the built page only.
 - Cartoon look: [KayKit](https://www.kaylousberg.com) Medieval Hexagon Pack and
   Adventurers Character Pack by Kay Lousberg, [CC0](https://creativecommons.org/publicdomain/zero/1.0/)
 - Built with [three.js](https://threejs.org) (MIT)
+- Scripts run in [QuickJS](https://bellard.org/quickjs/) through [quickjs-emscripten](https://github.com/justjake/quickjs-emscripten) (MIT)
