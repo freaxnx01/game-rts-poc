@@ -88,7 +88,25 @@ Music made with Suno (freaxnx01). Effects from CC0 recordings on OpenGameArt:
 [sheep](https://opengameart.org/content/sheep-baa),
 [thunder](https://opengameart.org/content/100-cc0-sfx-2),
 [birds](https://opengameart.org/content/ambient-bird-sounds),
-[crickets](https://opengameart.org/content/crickets-ambient-noise-loopable).
+[crickets](https://opengameart.org/content/crickets-ambient-noise-loopable),
+[gulls](https://opengameart.org/content/solo-seagull-sound-effects) by Rango Mango,
+[dog](https://opengameart.org/content/dog-barking-mono) by Brandon Morris,
+and the [elephant](https://commons.wikimedia.org/wiki/File:Elephant_voice_-_trumpeting.ogg) from Wikimedia Commons.
+
+### Voices
+
+Synthetic speech, made with [Piper](https://github.com/OHF-Voice/piper1-gpl). The voice models were trained on:
+[VCTK](https://datashare.ed.ac.uk/handle/10283/3443) (University of Edinburgh, CC BY 4.0),
+[SIWIS](https://datashare.is.ed.ac.uk/handle/10283/2353) (University of Edinburgh, CC BY 4.0),
+[Talrómur](http://hdl.handle.net/20.500.12537/104) (Reykjavik University, CC BY 4.0),
+[BU-TTS](https://huggingface.co/datasets/techiaith/bu-tts-cy-en) (Bangor University, CC BY),
+[Kasandra](https://huggingface.co/ondrazarici/Cassandra-Kasandra-piper-cz) by Ondřej Šimek (CC BY 4.0), and, all CC0:
+[Thorsten-Voice](https://github.com/thorstenMueller/Thorsten-Voice),
+[OHF voice datasets](https://github.com/OHF-Voice/voice-datasets) (Kerstin, Jirka, Darkman, Gosia),
+[CSS10 French](https://www.kaggle.com/datasets/bryanpark/french-single-speaker-speech-dataset),
+[MC Speech](https://www.kaggle.com/datasets/czyzi0/the-mc-speech-dataset),
+[NST](https://www.nb.no/sprakbanken/en/resource-catalogue/oai-nb-no-sbr-17/) and
+[NVCC](https://www.nb.no/sprakbanken/en/resource-catalogue/oai-nb-no-sbr-75/).
 
 This repo holds the built page only.
 
