@@ -1,0 +1,28 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Halberdia</title>
+<script>
+// Hands over what the player has saved at this address to the game at its new one, and to nobody else. Nothing is deleted here.
+const NEW = 'https://halberdia.freax.games';
+const kept = {};
+try { for (let i = 0; i < localStorage.length; i++) { const key = localStorage.key(i); if (key.startsWith('rts.')) kept[key] = localStorage.getItem(key); } } catch { /* forbidden */ }
+const send = (texts) => parent.postMessage({ kind: 'rts-load', kept, texts }, NEW);
+const read = () => new Promise((resolve, reject) => {
+  const request = indexedDB.open('rts', 1);
+  request.onupgradeneeded = () => request.result.createObjectStore('texts');
+  request.onerror = () => reject(request.error);
+  request.onsuccess = () => {
+    const texts = {};
+    const cursor = request.result.transaction('texts').objectStore('texts').openCursor();
+    cursor.onerror = () => reject(cursor.error);
+    cursor.onsuccess = () => {
+      const at = cursor.result;
+      if (!at) { request.result.close(); return resolve(texts); }
+      texts[at.key] = at.value;
+      at.continue();
+    };
+  };
+});
+// if the long texts cannot be read it stays silent, and the game asks again next time
+if (parent !== window) read().then(send, (error) => console.warn(error));
+</script>
